@@ -388,84 +388,6 @@
     }
 
     /*─────────────────────────────────────────────
-      VIDEO SPECS (tech database)
-    ─────────────────────────────────────────────*/
-    .specs-section {
-      background: #0d0d2b;
-      border-top: 5px solid var(--blue);
-      border-bottom: 5px solid var(--blue);
-      padding: 30px 20px;
-      position: relative;
-      overflow: hidden;
-    }
-    .specs-section::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(circle, rgba(0,51,153,.4) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-
-    .specs-title {
-      font-family: 'Bangers', cursive;
-      font-size: clamp(24px, 5vw, 44px);
-      color: #00ffcc;
-      text-shadow: 3px 3px 0 var(--blue), 5px 5px 0 #000;
-      text-align: center;
-      margin-bottom: 20px;
-      position: relative; z-index:2;
-    }
-
-    .specs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 14px;
-      max-width: 900px;
-      margin: 0 auto;
-      position: relative; z-index: 2;
-    }
-
-    .spec-card {
-      background: rgba(0,0,0,.7);
-      border: 3px solid #00ffcc;
-      border-radius: 6px;
-      padding: 16px 12px;
-      text-align: center;
-      animation: scanIn .4s ease both;
-      transition: transform .2s, box-shadow .2s;
-    }
-    .spec-card:hover {
-      transform: translateY(-6px) scale(1.03);
-      box-shadow: 0 8px 0 #00ffcc;
-    }
-    .spec-card:nth-child(1) { animation-delay: .1s; }
-    .spec-card:nth-child(2) { animation-delay: .2s; }
-    .spec-card:nth-child(3) { animation-delay: .3s; }
-    .spec-card:nth-child(4) { animation-delay: .4s; }
-    .spec-card:nth-child(5) { animation-delay: .5s; }
-    .spec-card:nth-child(6) { animation-delay: .6s; }
-    @keyframes scanIn {
-      0%   { opacity: 0; transform: translateX(-20px); }
-      100% { opacity: 1; transform: translateX(0); }
-    }
-
-    .spec-icon { font-size: 32px; margin-bottom: 6px; }
-    .spec-key {
-      font-family: 'Bangers', cursive;
-      font-size: 11px;
-      letter-spacing: 2px;
-      color: #00ffcc;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-    .spec-val {
-      font-family: 'Orbitron', monospace;
-      font-size: clamp(13px, 3vw, 17px);
-      font-weight: 900;
-      color: #fff;
-    }
-
-    /*─────────────────────────────────────────────
       SPIDER TRACKER MAP
     ─────────────────────────────────────────────*/
     .tracker-section {
@@ -752,7 +674,6 @@
     ─────────────────────────────────────────────*/
     @media (max-width: 500px) {
       .map-frame-outer iframe { height: 280px; }
-      .specs-grid { grid-template-columns: 1fr 1fr; }
     }
 
     /* RSVP */
@@ -923,86 +844,6 @@
     </div>
   </section>
 
-  <!-- ══ SPECS ══ -->
-  <section class="specs-section">
-    <h2 class="specs-title">🕸️ SPIDER DATABASE — SPECS DEL VIDEO</h2>
-    <div class="specs-grid">
-
-      <div class="spec-card">
-        <div class="spec-icon">🎥</div>
-        <div class="spec-key">Formato</div>
-        <div class="spec-val">MP4 / H.264</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">📐</div>
-        <div class="spec-key">Resolución</div>
-        <div class="spec-val">720 × 1280</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">📱</div>
-        <div class="spec-key">Aspecto</div>
-        <div class="spec-val">9 : 16</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">⚡</div>
-        <div class="spec-key">Frame Rate</div>
-        <div class="spec-val">30 FPS</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">⏱️</div>
-        <div class="spec-key">Duración</div>
-        <div class="spec-val">30 SEG</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">📡</div>
-        <div class="spec-key">Video Bitrate</div>
-        <div class="spec-val">2.19 Mbps</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">🔊</div>
-        <div class="spec-key">Audio</div>
-        <div class="spec-val">AAC – LC</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">🎙️</div>
-        <div class="spec-key">Audio Rate</div>
-        <div class="spec-val">48 000 Hz</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">🎚️</div>
-        <div class="spec-key">Canales</div>
-        <div class="spec-val">ESTÉREO</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">📊</div>
-        <div class="spec-key">Audio Bitrate</div>
-        <div class="spec-val">129 kbps</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">🎨</div>
-        <div class="spec-key">Color</div>
-        <div class="spec-val">YUV 4:2:0</div>
-      </div>
-
-      <div class="spec-card">
-        <div class="spec-icon">🏅</div>
-        <div class="spec-key">Perfil</div>
-        <div class="spec-val">HIGH L4.1</div>
-      </div>
-
-    </div>
-  </section>
-
   <!-- ══ SPIDER TRACKER MAP ══ -->
   <section class="tracker-section">
     <div class="tracker-header">
@@ -1089,7 +930,7 @@
   }
 
   // ─── Intersection Observer for panel animations ───
-  const panels = document.querySelectorAll('.panel, .spec-card');
+  const panels = document.querySelectorAll('.panel');
   const obs = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) {
