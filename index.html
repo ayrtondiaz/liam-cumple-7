@@ -754,6 +754,38 @@
       .map-frame-outer iframe { height: 280px; }
       .specs-grid { grid-template-columns: 1fr 1fr; }
     }
+
+    /* RSVP */
+    .rsvp-section {
+      padding: 40px 16px;
+      text-align: center;
+    }
+    .rsvp-btn {
+      display: inline-block;
+      font-family: 'Bangers', cursive;
+      font-size: clamp(24px, 6vw, 36px);
+      letter-spacing: 2px;
+      color: var(--white);
+      background: #25D366;
+      border: var(--outline);
+      box-shadow: var(--shadow);
+      border-radius: 14px;
+      padding: 16px 32px;
+      text-decoration: none;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .rsvp-btn:hover, .rsvp-btn:focus-visible {
+      transform: translate(-3px, -3px);
+      box-shadow: 9px 9px 0 #0a0a0a;
+    }
+    .rsvp-btn:active {
+      transform: translate(3px, 3px);
+      box-shadow: 3px 3px 0 #0a0a0a;
+    }
+    .rsvp-note {
+      margin-top: 14px;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
@@ -1016,6 +1048,16 @@
   <div class="alert-banner">
     <p class="alert-text">🏊 ¡NO TE OLVIDES DE TRAER TU MALLA PARA NADAR! 🏊</p>
   </div>
+
+  <!-- ══ RSVP ══ -->
+  <section class="rsvp-section">
+    <a class="rsvp-btn"
+       href="https://wa.me/5493873025039?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumple%207%20de%20Liam%20%F0%9F%95%B7%EF%B8%8F"
+       target="_blank" rel="noopener noreferrer">
+      ✅ CONFIRMAR ASISTENCIA
+    </a>
+    <p class="rsvp-note">Te lleva a WhatsApp para avisarnos 📲</p>
+  </section>
 
   <!-- ══ FOOTER ══ -->
   <footer class="footer">
